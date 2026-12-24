@@ -88,7 +88,7 @@
                 <div class="card card-center p-4 mb-30">
                   <figure class="card-img mx-auto mb-20">
                     <a href="{{ route('frontend.organizer.details', [$item->id, str_replace(' ', '-', $item->username)]) }}"
-                      target="_self" title="kreativDev">
+                      target="_self">
                       @if ($item->photo == null)
                         <img class="rounded-lg lazy" data-src="{{ asset('assets/front/images/user.png') }}" alt="image">
                       @else

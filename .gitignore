@@ -10,9 +10,7 @@
 # Laravel runtime / cache
 /public/hot
 /public/storage
-/public/updater
 /storage/*.key
-/storage/installed
 /storage/logs/*
 !/storage/logs/.gitignore
 /storage/framework/cache/data/*

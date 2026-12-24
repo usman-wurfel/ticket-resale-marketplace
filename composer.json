@@ -1,7 +1,7 @@
 {
   "name": "laravel/laravel",
   "type": "project",
-  "description": "The Laravel Framework.",
+  "description": "Ticket ReSell marketplace.",
   "keywords": [
     "framework",
     "laravel"
@@ -20,7 +20,6 @@
     "iyzico/iyzipay-php": "^2.0",
     "james-heinrich/getid3": "^1.9",
     "kreait/firebase-php": "^7.6",
-    "kreativdev/installer": "^1.1",
     "laravel-notification-channels/webpush": "6.0.0",
     "laravel/framework": "^9.0",
     "laravel/sanctum": "^3.3",
